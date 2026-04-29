@@ -1,0 +1,22 @@
+# 1. THE MOST IMPORTANT PART: Security
+.env
+
+# 2. Virtual Environment (Avoid uploading your virtual environment)
+env/
+venv/
+ENV/
+
+# 3. Python Cache 
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 4. Database
+db.sqlite3
+db.sqlite3-journal
+
+# 5. IDE & System Files
+.vscode/
+.idea/
+.DS_Store
